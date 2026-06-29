@@ -1,0 +1,1994 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+  }
+
+  body {
+    background-color: #014e56; 
+  }
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;   
+  }
+  .menyu .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .menyu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 80px;
+  }
+
+  .links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+  .icons{
+    margin-left: 100px;
+  }
+  .logo{
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+  }
+  .home-color{
+      color: white;
+  }
+
+  .about-color{
+      color: white;
+  }
+
+
+  .text-color {
+    color: white;
+    text-decoration: none;
+  }
+
+
+  .text-color-black{
+      color: black;
+      text-decoration: none;
+  }
+
+
+  /* .btn {
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 25px;
+
+  }
+  .btn:hover {
+    background: white;
+    color: black;
+  } */
+
+  .btn {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+  }
+
+
+  .iconss{
+    display: none;
+  }
+  .btn a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .first-section{
+      display: flex;
+      gap: 1px;
+  }
+
+
+
+  .hero-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+  .left p {
+    margin-top: 154px;
+    margin-left: 65px;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+    line-height: 1.1;
+    max-width: 500px;
+  }
+
+
+  .left span {
+    color: #f67e7e;
+  }
+
+
+  .right {
+    max-width: 450px;
+    margin-top: 215px;
+  }
+
+  .right p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+      .services {
+      padding: 100px 60px;
+      }
+
+
+  .services-box {
+    height: 505px;
+    padding: 140px;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #012F34;
+  } 
+
+
+  .secondsection-left h2 {
+    color: white;
+    font-size: 40px;
+    line-height: 1.3;
+    margin-top: 54px
+  ;
+  }
+
+  .lefft-righht{
+    padding-top: 198px;
+  }
+
+
+  .secondsection-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+
+  .item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .item img {
+    width: 50px;
+    height: 50px;
+  }
+
+
+  .item h3 {
+    color: #f67e7e;
+    margin-bottom: 8px;
+  }
+
+  .item p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 400px;
+  }
+    
+
+  .services-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: flex-start;
+  }
+
+
+  .secondsection-left h2 {
+    color: white;
+    font-size: 40px;
+    line-height: 1.3;
+    margin-bottom: 340px;
+  }
+
+
+  .secondsection-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 340px;
+  }
+
+
+  .item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+
+  .item img {
+    width: 50px;
+  }
+
+
+  .item h3 {
+    color: #f67e7e;
+    margin-bottom: 8px;
+  }
+
+  .item p {
+    color: #ffffffcc;
+    line-height: 1.6;
+  }
+  .img-dumaloq{
+      position: absolute;
+      top : 178px;
+      left : 0px
+  }
+
+  .seconnd{
+      width: 100%;
+      background-color: #012F34;
+  }
+  .ota-left-right{
+      gap: 325px  ;
+      display: flex;
+      margin-left:100px ;
+  }
+  .first-section-right-left{
+      max-width: 100%;
+      margin-bottom: 200px;
+  }
+
+
+  .success-stories {
+      max-width: 1110px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+  }
+
+  .section-heading {
+      text-align: center;
+      margin-bottom: 3rem;
+  }
+
+  .section-heading h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #0a0a0a;
+      margin-bottom: 0.5rem;
+  }
+
+  .section-heading .highlight {
+      color: #4f46e5;
+      position: relative;
+  }
+
+
+  .testimonials {
+    background: #0b3f3f;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .testimonials-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .testimonial-item {
+    flex: 1;
+  }
+
+  .testimonial-item::before {
+    content: "“";
+    color: #79C8C7;
+  }
+
+  .testimonial-item h4 {
+    color: #79C8C7;
+  }
+
+  .testimonial-item img {
+    width: 50px;
+    border-radius: 50%;
+  }
+
+
+
+  .quote-text {
+      font-size: 1rem;
+      color: white;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      position: relative;
+      padding-left: 1rem;
+      border-left: 3px solid #4f46e5;
+  }
+
+.iconsss{
+  display: none;
+}
+  .author-info {
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid #f3f4f6;
+  }
+  .author-info img{
+    width: 66px;
+    height: 66px;
+  }
+
+  .author-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #79C8C7;
+      margin-bottom: 0.25rem;
+  }
+
+  .author-title {
+      font-size: 0.85rem;
+      color: white;
+      font-weight: 400;
+  }
+  .myteam{
+      color: #fff;
+  }
+
+
+
+
+
+  .text-ona{
+      display: flex;
+      text-align: center;
+      margin-top: 76px;
+      gap: 300px;
+  }
+  .h1-last{
+      margin-left:263px ;
+      font-style: oblique;
+  }
+
+  .ona-footer{
+      height: 200px;
+      background-color: #F67E7E;
+      display: flex;
+      gap: 260px;
+  }
+  .btnn{
+    width: 153px;
+    height: 52px;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 10px 20px;
+    text-decoration: none;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-size: 15px;
+    transition: 0.3s ease;
+  }
+
+  .btnn:hover{
+    background-color: #79c8c7;
+    color: white;
+  }
+  .center-footer-last{
+      margin-left: 65px;
+      margin-top: 20px;
+      color: grey;
+      font-size: 15px;
+  }
+  .footer-last-details{
+      background-color: #0a0a0a;
+      height: 200px;
+      text-align: center;
+      display: flex;
+      gap: 200px;
+  }
+  .Copyright{
+    margin-top: 51px;
+    color: grey;
+    font-size: 15px; 
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: right;
+
+  }
+  .birxil{
+      color: white;
+      margin-top: 25px;
+      display: flex;
+  }
+  .footer-secondary-div{
+    display: flex;
+    text-align: center;
+    gap: 100px;
+    margin-top: 50px;
+  }
+  .left-footer-last{
+    margin-left: 165px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+
+  }
+  .center-footer-last{
+  font-family: Livvic;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+
+  }
+  .img-dumaloq2{
+      margin-left: 800px;
+      
+  }
+  .img-dumaloq3{
+      position: absolute;
+      margin-left: 1070px;
+      top: 2339px;
+      right: 0px;
+  }
+  .icons{
+    display: flex;
+    gap :  16px
+  }
+  .COpyrigth{
+    position: absolute;
+    top: 2350px;
+    color: grey;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    font-weight: 600;
+    text-align: right;
+    color: grey;
+    font-size: 15px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: right;
+  }
+  .director-card h3{
+    color: #79C8C7;
+  }
+  .chortichka{
+      margin-top: 125px;
+      position: relative;
+      display: inline-block;
+  }
+  .chortichka::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background-color: #79C8C7;
+    border-radius: 2px;
+  }
+  .dumalooq{
+    position: absolute;
+    margin-left: 490px;
+    margin-top: 400px ;
+    margin-right: 0px;
+    width: 100px;
+    height: 244px;
+  }
+
+  .chiziq_qizil {
+    position: relative; 
+    display: inline-block;
+  }
+
+  .chiziq_qizil::before {
+    content: '';
+    position: absolute;
+    margin-left: 100px;
+    top: -20px;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background-color: #F67E7E;
+    border-radius: 2px;
+  }
+  .stories {
+    background: #014e56;
+    padding: 120px 20px;
+    text-align: center;
+  }
+
+
+  .stories h2 {
+    color: #fff;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+    max-width: 900px;
+    margin: 0 auto 80px;
+  }
+
+  .stories h2 span {
+    color: #79c8c7;
+  }
+
+  .stories-wrapper {
+    display: flex;
+    gap: 30px;
+  
+  }
+  .rigght-footer-last{
+    display: none;
+  }
+  .iconds{
+    display: none;
+  }
+  .Copyrfdight{
+    display: none;
+  }
+  .story-card {
+    max-width: 350px;
+    position: relative; 
+    text-align: center;
+  }
+
+
+.center-footer-lastssd{
+  color: grey;
+  margin-top: 40px;
+}
+  .img-qovus {
+    position: absolute;
+    top: -35px; 
+    left: 50%;
+    transform: translateX(-50%);
+  }
+    
+  .dumaaaloqq{
+    position: absolute;
+    margin-left: 1137px;
+    margin-top: 275px;
+
+  }
+  .dumdumaloq{
+    position: absolute;
+    margin-top: 57px;
+  }
+
+
+
+  .story-card p {
+    color: #fff;
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .story-card h4 {
+    color: #79c8c7;
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .job {
+    display: block;
+    color: #fff;
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 25px;
+  }
+
+  .avatar {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    border: 2px solid #c4fffe;
+    object-fit: cover;
+  }
+  .chortichls_div{
+    margin-left: 220px;
+  }
+  .chortichkan2{
+        margin-top: 125px;
+      position: relative;
+      display: inline-block;
+  }
+  .chortichkan2::before{
+    content: '';
+    position: absolute;
+    margin-left: 100px;
+    top: -20px;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background-color: #F67E7E;
+    border-radius: 2px;
+  }
+  .uchtachizu{
+    display: none;
+
+  }
+  .left2{
+    margin-top: 154px;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+    line-height: 1.1;
+    max-width: 500px;
+  }
+  .right2{
+  margin-top: 200px;
+  }
+  .right2 p {
+    width: 730px;
+    height: 112px;
+    color: white;
+    
+  }
+  .chortichka2{
+    margin-top: 125px;
+      position: relative;
+      display: inline-block;
+  }
+  .chortichka2::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background-color: #F67E7E;
+    border-radius: 2px;
+  }
+  .dumaloq-about{
+    position: absolute;
+    left: 1375px;
+    
+  }
+  .seconnnd{
+    background: #004047;
+  }
+  .dumdddumaloq{
+    position: absolute;
+    right: 1276px;
+    top: 1585px;
+  }
+  .icondss{
+    margin-top: 15px;
+    margin-left: 50px;
+    display: flex;
+    gap: 20px;
+  }
+  .stylesss{
+    height: 437px;
+    background: #012F34;
+    padding: 120px 20px;
+    text-align: center;
+  }
+  .h1111{
+    color: white;
+    font-style: italic;
+    margin-top: 30px;
+  }
+  .styles_images{
+    margin-top: 55px;
+    margin-left: 85px;
+    display: flex;
+    gap: 80px;
+  }
+  .directors{
+      background:#004047;
+      padding:140px 0;
+      height: 980px;
+  }
+
+  .directors h2{
+      text-align:center;
+      font-size:48px;
+      font-weight:700;
+      margin-bottom:64px;
+  }
+
+  .directors-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:30px;
+  }
+
+  .director-card{
+      background:#012F34;
+      text-align:center;
+      padding:32px 24px 60px;
+      position:relative;
+      min-height:250px;
+  }
+  .mediaa{
+    display:none;
+  }
+  .director-img{
+      width:96px;
+      height:96px;
+      border-radius:50%;
+      border:2px solid #79C8C7;
+      object-fit:cover;
+      margin-bottom:16px;
+  }
+ .Copykvright{
+      margin-top: 51px;
+    color: grey;
+    font-size: 15px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: right;
+ }
+  .director-card h3{
+      color:#79C8C7;
+      font-size:18px;
+      margin-bottom:6px;
+  }
+
+  .director-card p{
+      color:#fff;
+      font-size:15px;
+      font-style:italic;
+  }
+
+  .quote{
+      max-width:250px;
+      margin:20px auto 0;
+      line-height:1.7;
+      font-style:normal;
+  }
+  .riighttt{
+      flex: 1;
+      max-width: 500px;
+      width: 100%;
+  }
+  .plus-btn img {
+      transition: 0.3s;
+  }
+
+  .director-card.active .plus-btn img {
+      transform: rotate(45deg);
+  }
+  .plus-btn {
+      position: absolute;
+      bottom: -24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10; 
+  }
+
+  .plus-btn {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #F67E7E;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+  }
+  .iconssss{
+    display: none;
+  }
+  .Copyfdright{
+    display: none;
+  }
+  .Copykvright{
+     margin-top: 30px;
+    color: grey;
+  }
+  .cennnter-footer-last{
+    display: none;
+  }
+  
+  .plus-btn:hover {
+      background: #79C8C7;
+  }
+  .Meeet{
+    color: white;
+  }
+  .dumaldsd{
+    position: absolute;
+    top: 604px;
+  }
+  .tirburcak{
+    position: absolute;
+    left: 1328px;
+    margin-top: 87px;
+  }
+   .cennter-footer-last{
+    display: none;
+ }
+  .redddfa{
+    font-size: 32px;
+    font-style: italic;
+    color: #f67e7e;
+    position: absolute;
+    top:325px ;
+  }
+  .h1_Contact{
+    color: white;
+    font-size:64px ;
+    position: absolute;
+    top: 190px;
+  }
+  .div_imagees{
+    position: absolute;
+    top: 400px;
+    
+  }
+  .father_last_sectiooon{
+    margin-top: 120px;
+    display: flex;
+    gap: 697px;
+    height: 585px;
+  }
+  .Media_about_dumaloq{
+    display: none;
+  }
+  .first_image{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+  }
+  .thirty_image{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 23px;
+  }
+  .second_image{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+  }
+  .p_last{
+    color: white;
+  }
+  .contact_dumaloq{
+    position: absolute;
+    top: 200px;
+  }
+  .contact-right {
+      flex: 1;
+  }
+
+  .dumaoqodq{
+    position: absolute;
+    margin-left: 1237px;
+    right: 0px;
+    top: 580px;
+    width: 90px;
+    height: 215px;
+  }
+  .card-info {
+      position: absolute;
+      inset: 0;
+      background: #012F34;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+
+      padding: 20px;
+      text-align: center;
+
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s;
+  }
+
+  .director-card.active .card-info {
+      opacity: 1;
+      visibility: visible;
+  }
+  .qush_in{
+    display: flex;
+    gap: 12px;
+    margin-top: 40px;
+  }
+  #contactForm {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+  }
+
+  #contactForm input,
+  #contactForm textarea {
+      width: 100%;   
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, .5);
+      padding: 12px;
+      color: white;
+      font-size: 16px;
+      outline: none;
+      transition: 0.3s ease;
+  }
+  #contactForm input::placeholder,
+  #contactForm textarea::placeholder {
+      color: rgba(255, 255, 255, .6);
+  }
+
+  #contactForm input:hover,
+  #contactForm textarea:hover {
+      border-bottom: 2px solid #F67E7E;
+  }
+
+  #contactForm button {
+      width: 120px;
+      padding: 12px;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #014E56;
+      font-weight: 700;
+      cursor: pointer;
+  }
+
+  #successMessage {
+      margin-top: 20px;
+      color: #79C8C7;
+      font-weight: 700;
+  }
+  .btn:hover{
+    background-color: #79c8c7;
+  }
+  .first-ssction-right-left{
+      max-width: 100%;
+      margin-bottom: 200px;
+  }
+
+  @media (max-width: 1024px) {
+    
+    .first-section-right-left{
+      display: flex;
+      text-align: center;
+    }
+
+  }
+
+  .menyu .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menyu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+ 
+.links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+ 
+.logo{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+.home-color{
+    color: white;
+}
+ 
+.about-color{
+    color: white;
+}
+ 
+.text-color {
+  color: white;
+  text-decoration: none;
+}
+ .center-footer-lasts{
+  margin-top: 20px;
+  color: grey;
+ }
+.btn {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+ 
+.btn a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+}
+ 
+.first-section{
+    display: flex;
+    gap: 1px;
+}
+ 
+.left p {
+  margin-top: 154px;
+  margin-left: 65px;
+  color: white;
+  font-size: 70px;
+  font-weight: bold;
+  line-height: 1.1;
+  max-width: 500px;
+}
+ 
+.left span {
+  color: #f67e7e;
+}
+ 
+.right {
+  max-width: 450px;
+  margin-top: 215px;
+}
+ 
+.right p {
+  color: white;
+  font-size: 16px;
+  line-height: 1.6;
+}
+   .Copyyright{
+    display: none;
+  }
+.img-dumaloq{
+    position: absolute;
+    top : 178px;
+    left : 0px
+}
+.yarimdumaloq{
+  display: none;
+}
+.first-section-right-left{
+    max-width: 100%;
+    margin-bottom: 200px;
+    position: relative;
+}
+ 
+.chortichls_div{
+  margin-left: 220px;
+}
+ 
+.chortichka{
+    margin-top: 125px;
+    position: relative;
+    display: inline-block;
+}
+.chortichka::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background-color: #79C8C7;
+  border-radius: 2px;
+}
+ 
+.img-dumaloq2{
+    margin-left: 800px;
+}
+.dum{
+  display: none;
+}
+.btn:hover{
+  background-color: #79c8c7;
+}
+ .Copyright{
+  display: block;
+ }
+
+@media (max-width: 1024px) {
+ 
+  .menyu {
+    padding: 20px 30px;
+  }
+ 
+  .links a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+ 
+  .btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+ 
+  .first-section-right-left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 80px;
+  }
+ 
+  .first-section{
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+ 
+  .left, .right{
+    max-width: 600px;
+    width: 100%;
+  }
+ 
+  .left p {
+    margin-top: 60px;
+    margin-left: 0;
+    font-size: 44px;
+    max-width: 100%;
+  }
+ 
+  .chortichls_div{
+    margin-left: 0;
+  }
+ 
+  .chortichka{
+    margin-top: 30px;
+  }
+ 
+  .right {
+    margin-top: 30px;
+    max-width: 480px;
+  }
+ 
+  .right p{
+    font-size: 15px;
+  }
+ 
+  .img-dumaloq2{
+    margin-left: 0;
+    position: relative;
+    width: 300px;
+    margin-left: 375px;
+    bottom: 0px;
+  }
+ 
+  .img-dumaloq{
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 220px;
+    display: none;
+  }
+ 
+}
+@media (max-width: 1024px) {
+
+  .chiziq_qizil{
+    margin-left: 290px;
+  }
+  .ota-left-right{
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 0;
+    align-items: center;
+    text-align: center;
+  }
+
+  .secondsection-left h2{
+    font-size: 28px;
+    margin-bottom: 0;
+    display: flex;
+    margin-right: 230px;
+  }
+
+  .secondsection-right{
+    margin-bottom: 40px;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .item p{
+    max-width: 100%;
+  }
+
+  .dumalooq{
+    display: none;
+  }
+
+  .chiziq_qizil::before{
+    margin-left: 0;
+  }
+
+}
+
+@media (max-width: 1024px) {
+
+  .stories{
+    padding: 60px 20px;
+  }
+
+  .stories h2{
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 40px;
+  }
+
+  .stories-wrapper{
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+  }
+
+  .story-card{
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .dumaaaloqq{
+    display: none;
+  }
+
+  .torburche{
+    display: none;
+  }
+
+}
+
+@media (max-width: 1024px) {
+
+
+  .text-ona{
+    display: flex ;
+    gap: 84px;
+  }
+
+  .h1-last{
+    margin-left: 97px;
+    font-size: 28px;
+  }
+ 
+}
+
+@media (max-width: 1024px) {
+  .footer-last-details{
+    height: 271px;
+  }
+  .icons{
+    position: absolute;
+    right:800px;
+    margin-top:170px;
+    left: 150px
+  }
+  .Copyright{
+    position: absolute;
+    right: 100px;
+    margin-top: 170px
+  }
+  .center-footer-last{
+    width: 280px;
+    height:100px;
+    position: absolute;
+    margin-top: 50px;
+    left: 575px
+  }
+}
+
+@media (max-width: 1024px) {
+  .first-ssction-right-left{
+    
+    height: 250px
+  }
+  .right2{
+    position: absolute;
+    margin-top: 200px;
+    height: 250px;
+    font-size: 15px;
+    line-height: 28px;
+    font-weight: 600;
+    margin-left: 50px 
+  }
+  .left2{
+    position: absolute;
+    margin-top:90px;
+    margin-right: 100px
+  }
+  .chortichka2{
+    display: none
+  }
+  .dumaloq-about{
+    position: absolute;
+    top: 325px ;
+    left: 920px;
+   
+  }
+}
+@media (max-width: 1024px) {
+.directors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+}
+.directors{
+  height: 1219px;
+}
+.director-card{
+  width: 350px;
+  margin-left:67px ;
+}
+.dumaldsd{
+  position: absolute;
+  top: 526px;
+}
+  .tirburcak{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 920px;
+    top: 1574px;
+  }
+  .Media_about_dumaloq{
+    left: 1px;
+    position: absolute;
+    top: 1745px;
+    display: block;
+  }
+  .styles_images {
+    margin-left: 30px;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .father_last_sectiooon {
+    display: flex;
+    height: 1150px;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+  .last_left_imagesandtexts{
+    position: absolute;
+    top: 1px;
+    right: 700px;
+    display:flex ;
+    align-items: center;
+
+  }
+  
+  .riighttt{
+    position: absolute;
+    top: 800px;
+    width: 500px;
+  }
+  .redddfa{
+    margin-top: 1px;
+    width: 200px;
+    height: 48px;
+    margin-left: 50px
+  }
+  .h1_Contact{
+    margin-left:45px;
+  }
+  .second_image{
+    margin-top: 1px;
+  }
+  .first_image{
+    margin-top: 20px;
+  }
+  .div_imagees{
+    margin-top: 50px;
+  }
+  .p_last{
+    width: 420px;
+    height: 28px;
+  }
+  .dumaoqodq{
+    position: absolute;
+    top: 1130px;
+  }
+}
+      .uchtachizu{
+      display: none;
+    }
+
+@media (max-width: 480px) {
+    .uchtachizu{
+    display: block;
+ }
+  .links {
+    display: none;
+  }
+  .btn{
+    display: none;
+  }
+  .left p {
+    width: 327px;
+    height: 80px;
+    font-size: 40px;
+    margin-left: 80px;
+  }
+  .right p {
+    width: 327px;
+    height: 112px;
+    font-size: 13px;
+    margin-left:80px ;
+  }
+  .chortichka{
+    display: none;
+  }
+  .img-dumaloq2{
+    position: absolute;
+    margin-left: 90px;
+    top: 350px;
+  }
+
+}
+   
+@media (max-width: 480px) {
+  .secondsection-left {
+    position: absolute;
+    top: 450px;
+    left: 33px;
+  }
+  
+  .chiziq_qizil {
+    position: absolute;
+    top: 500px;
+    right: 445px;
+  }
+  .dum{
+    display: block;
+    position: absolute;
+    left: 379px;
+    top: 440px;
+  }
+
+  .secondsection-right {
+    display: flex;
+    flex-direction: column;   
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .secondsection-right .item {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+  .cennter-footer-last{
+    width: 327px;
+    top: 3900px;
+    position: absolute;
+    display: block;
+    color: grey;
+    left: 70px;
+  }
+  .secondsection-right .item img {
+    margin-bottom: 15px;
+  }
+
+  .secondsection-right .item h3 {
+    margin-bottom: 10px;
+  }
+
+  .secondsection-right .dumalooq {
+    display: none;   
+  }
+  .lefft-righht{
+    height: 1073px;
+  }
+  .item{
+    margin-top: 70px;
+  }
+  .dumalooq{
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+    .dumdumaloq{
+      position: absolute;
+      top: 2703px;
+      width: 150px;
+    }
+    .img_icooons{
+      display: none;
+    }
+    .h1-last{
+      margin-left: 100px;
+
+    }
+    .center-footer-lasts{
+      display: none;
+    }
+    .COpyrigth{
+      display: none;
+    }
+    .btnn{
+      position: absolute;
+      margin-left: 160px ;
+      margin-top: 65px ;
+      width: 153px;
+      height: 55px;
+    }
+    .ona-footer{
+      height: 250px;
+    }
+
+}
+.Copyyright{
+    
+    color: grey;
+    font-size: 15px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: right;
+  position: absolute;
+  left: 1px;
+  width: 255px;
+  top: 870px;
+  font-size: 15px;
+  
+}
+@media (max-width: 480px) {
+  .footer-secondary-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    padding: 30px 20px;
+  }
+
+  .left-footer-last {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .myteam {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .left-footer-last .birxil {
+    display: inline-block;
+    margin: 0 10px;
+    text-decoration: none;
+    color: #fff;
+  }
+
+  .center-footer-last p {
+    line-height: 1.8;
+  }
+
+  .right-footer-last {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right-footer-last .icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+
+  .right-footer-last .icons img {
+    width: 22px;
+    height: 22px;
+  }
+  .right-footer-last .icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;     
+  gap: 15px;               
+  margin-top: 170px;
+  margin-left: 45px;
+}
+
+  .Copyright {
+    font-size: 13px;
+    opacity: 0.8;
+    position: absolute;
+    top: 3050px;
+    right: 140px;
+  }
+  .footer-last-details{
+    height: 400px;
+  }
+  .center-footer-last{
+    position: absolute;
+    top: 3010px;
+    left: 1px;
+    width: 350px;
+    
+    font-size: 15px;
+  }
+  .icons{
+    position: absolute;
+    top: 3000px;
+    left: 180px;
+  }
+  .mediaa{
+    display: block;
+    position: absolute;
+    width: 125px;
+    left: 350px;
+    top: 2555px;
+  }
+  .torburche{
+    display: block;
+    position: absolute;
+    width: 75px;
+  }
+
+  .center-footer-lasts p{
+    display: none;
+  }
+  .Copyrsight{
+    display: none;
+  }
+}
+.mobile-menu{
+  display: none;
+}
+@media (max-width: 480px) {
+
+  .mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background-color: #2c6e6e;
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  transform: translateX(100%);
+  transition: transform 0.4s ease;
+  z-index: 1000;
+}
+
+
+.mobile-menu.active {
+  transform: translateX(0);
+}
+
+
+.mobile-menu a {
+  color: #ffffff;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.a_href_mediaac{
+  margin-top: 112px;
+}
+.about_media{
+  position: absolute;
+  top: 164px;
+}
+.home_mediac{
+  position: absolute;
+  top: 100px  ;
+}
+
+.contact-btn  {
+
+  width: 136px;
+  display: inline-block;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 16px;
+  margin-top: 56px;
+  transition: all 0.3s ease;
+  margin-left: 26px;
+}
+.mediac_dumaloq{
+  position: absolute;
+  left: 155px;
+  top: 400px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+.a_href_mediaac{
+  margin-top: 112px;
+}
+.about_media{
+  position: absolute;
+  top: 164px;
+}
+.home_mediac{
+  position: absolute;
+  top: 100px;
+}
+.mediac_dumaloq{
+  position: absolute;
+  left: 155px;
+  top: 400px;
+}
+}
+
+.neznayu{
+  display: none;
+}
+.yarim_dumaloq{
+  display: none;
+}
+
+.Same_of_Our_img{
+  display: none;
+}
+.group_bii_img{
+  display: none;
+}
+@media (max-width: 480px) {
+  .dumaloq-about{
+    display: none;
+  }
+  .left2{
+    margin-left: 100px;
+  }
+  .right2 p{
+    width: 327px;
+    font-size: 15px
+  }
+  .first-ssction-right-left{
+    height: 400px;
+  }
+  .neznayu{
+    display: block ;
+    position: absolute;
+    top: 570px;
+    left: 379px;
+  }
+ .dumaldsd{
+  display: none;
+ }
+ .yarim_dumaloq{
+  display: block;
+  position: absolute;
+  top: 673px;
+ }
+
+  .directors-grid {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 40px;
+    position: absolute;
+  }
+  .directors{
+    height: 2062px;
+  }
+  .Copyfdright{
+    left: 100px;
+    top: 1660px;
+    position: absolute;
+    display: block;
+    color: grey;
+  }
+  .iconssss{
+    gap: 20px;
+    left: 175px;
+    top: 1600px;
+    position: absolute;
+    display: block;
+    display: flex;
+  }
+  .cennnter-footer-last{
+    width: 327px;
+    left: 70px;
+    top: 1540px;
+    position: absolute;
+    color: grey;
+    display: block;
+  }
+  .tirburcak{
+    position: absolute;
+    left: 5px;
+    top: 2563px;
+    left: 380px;
+  }
+  .Media_about_dumaloq{
+    display: none;
+  }
+    .stylesss {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    height: 700px;
+    
+  }
+
+  .styles_images {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 60px;
+    position: absolute
+    r
+  }
+.h1111{
+  position: absolute;
+  top: 2800px;
+  left: 100px;
+}
+  .styles_images img {
+    max-width: 150px;
+  }
+  .dumdumaloq{
+    display: none;
+  }
+  .center-footer-last{
+    position: absolute;
+    top: 3020px;
+  } 
+  .Copyright{
+    position: absolute;
+    top: 3060px;
+  }
+  
+  .icons{
+    position: absolute;
+    top: 3000px;
+    left: 190px;
+    gap: 30px;
+    display: flex;
+  }
+
+  .Same_of_Our_img{
+    display: block;
+    position: absolute;
+    top: 2734px;
+    left: 1px;
+  }
+.Copyyright{
+  display: block;
+}
+.Copyyright{
+  color: grey;
+  position: absolute;
+  left: -130px;
+  width: 255px;
+  top: 880px;
+  font-size: 15px;
+}
+
+  .group_bii_img{
+    display: block;
+    position: absolute;
+    top: 3562px;
+  }
+  .rigght-footer-last{
+    display: block;
+  } 
+  .iconsss{
+    top: 3980px;
+    display: block;
+    position: absolute;
+    left: 170px;
+    display: flex;
+    gap: 20px;
+  }
+  .h1_Contact{
+    font-size: 40px;
+    top: 120px;
+    position: absolute;
+    left: 330px;
+  }
+  .Copykvright{
+    display: none;
+  }
+  .icondss{
+    display: none;
+  }
+  .center-footer-lastssd{
+    display: none;
+  }
+  .redddfa{
+    width: 240px;
+    font-size: 40px;
+    top: 180px;
+    position: absolute;
+    left: 290px;
+  } 
+  .contact_dumaloq{
+    display: none;
+  }
+  .div_imagees{
+    top: 250px;
+    position: absolute;
+    left: 290px;
+  }
+  .second_image{
+    font-size: 18px;
+    width: 300px;
+  }
+  .first_image{
+    font-size: 18px;
+    width: 300px;
+  }
+  .thirty_image{
+    font-size: 18px;
+    width: 300px;
+  }
+  .dumaoqodq{
+    display: none;
+  }
+  .yarimdumaloq{
+    top: 1228px;
+    left: 379px;
+    position: absolute;
+    display: block;
+  }
+ #contactForm{
+  position: absolute;
+  left: 80px;
+  width: 327px;
+ }
+}
+
+
